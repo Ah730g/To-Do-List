@@ -1,3 +1,6 @@
+body {
+  background-color: black;
+}
 .App {
   text-align: center;
 }
@@ -35,4 +38,43 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+/* Start ToDo */
+.todo-card {
+  transition: all 0.3s !important;
+  border-radius: 6px !important;
+}
+.todo-card:hover {
+  padding: 20px 0;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.4);
+}
+.btn-icons {
+  transition: 0.3s !important;
+}
+.btn-icons:hover {
+  background-color: #c3c3c3 !important;
+  box-shadow: 0 7px 7px rgba(0, 0, 0, 0.4);
+}
+/* End ToDo */
+
+@font-face {
+  font-family: alexandria;
+  src: url('/public/fonts/Alexandria-Bold.ttf');
+  font-weight: bold;
+}
+@font-face {
+  font-family: alexandria;
+  src: url('/public/fonts/Alexandria-Light.ttf');
+  font-weight: 200;
+}
+@font-face {
+  font-family: alexandria;
+  src: url('/public/fonts/Alexandria-Black.ttf');
+  font-weight: 900;
+}
+@font-face {
+  font-family: alexandria;
+  src: url('/public/fonts/Alexandria-Regular.ttf');
+  font-weight: 400;
 }
